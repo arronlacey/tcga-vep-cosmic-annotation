@@ -1,0 +1,13 @@
+# R
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# outputs
+GDCdata/
+*.tsv.gz
+
+# misc
+.DS_Store
+

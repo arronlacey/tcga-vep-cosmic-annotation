@@ -1,0 +1,18 @@
+project: TCGA-BRCA
+n_samples: 100
+sample_types:
+  - Primary Tumor
+rna:
+  data_category: Transcriptome Profiling
+  data_type: Gene Expression Quantification
+  workflow_type: STAR - Counts
+maf:
+  pipeline: ensemble
+vep:
+  batch_size: 150
+  # Max recommended ~200 per request
+  sleep_seconds: 0.3
+  # polite delay between requests
+  server: https://rest.ensembl.org
+  species: human
+  assembly: GRCh38
